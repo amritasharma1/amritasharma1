@@ -1,6 +1,4 @@
-# Amrita Sharma
-
-**Exploring practical GenAI, from grounded answers to evaluation.**
+<img src="./profile-banner.svg" alt="Amrita Sharma: practical GenAI" width="100%">
 
 Two live demos bring together retrieval, tool use, guardrails and repeatable evaluation.
 
